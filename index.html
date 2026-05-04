@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Blackwolf Electrical — trusted local electrician serving Ballarat and Melbourne. Friendly service, fair pricing, quality workmanship. Call Lochie today.">
+<title>Blackwolf Electrical | Ballarat & Melbourne Electrician</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --yellow:#FFD60A;
+  --yellow-dark:#E6BE00;
+  --yellow-tint:#FFF8D6;
+  --yellow-soft:#FFFCEC;
+  --charcoal:#1A1A1D;
+  --charcoal-soft:#2C2C30;
+  --grey:#6B6B70;
+  --light:#F5F5F7;
+  --white:#FFFFFF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',sans-serif;color:var(--charcoal);line-height:1.65;background:var(--white);overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Raleway',sans-serif;font-weight:800;line-height:1.15;color:var(--charcoal)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:1000;background:var(--charcoal);color:var(--white);border-bottom:3px solid var(--yellow)}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;max-width:1200px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Raleway',sans-serif;font-weight:900;font-size:1.4rem;letter-spacing:.5px;color:var(--white)}
+.logo i{color:var(--yellow);font-size:1.6rem}
+.logo span.accent{color:var(--yellow)}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-weight:600;font-size:.95rem;transition:color .25s}
+.nav-links a:hover{color:var(--yellow)}
+.nav-cta{background:var(--yellow);color:var(--charcoal)!important;padding:10px 20px;border-radius:4px;font-weight:700}
+.nav-cta:hover{background:var(--white);color:var(--charcoal)!important}
+.hamburger{display:none;background:none;border:none;color:var(--white);font-size:1.6rem;cursor:pointer;padding:8px;min-width:48px;min-height:48px}
+
+/* HERO */
+.hero{position:relative;background:linear-gradient(135deg,#1A1A1D 0%,#2C2C30 60%,#1A1A1D 100%);color:var(--white);padding:90px 0 110px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--yellow) 1px,transparent 1px),linear-gradient(90deg,var(--yellow) 1px,transparent 1px);background-size:60px 60px;opacity:.06}
+.hero::after{content:"";position:absolute;right:-150px;top:-150px;width:500px;height:500px;background:radial-gradient(circle,rgba(255,214,10,.18) 0%,transparent 70%);border-radius:50%}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.3fr 1fr;gap:60px;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,214,10,.15);border:1px solid var(--yellow);color:var(--yellow);padding:8px 16px;border-radius:30px;font-size:.85rem;font-weight:600;margin-bottom:24px;letter-spacing:.5px;text-transform:uppercase}
+.hero h1{font-size:clamp(2rem,4.5vw,3.6rem);color:var(--white);margin-bottom:24px}
+.hero h1 span{color:var(--yellow);position:relative;display:inline-block}
+.hero h1 span::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:6px;background:var(--yellow);opacity:.3}
+.hero p.sub{font-size:1.15rem;color:#D5D5D8;margin-bottom:36px;max-width:560px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;font-weight:700;font-family:'Raleway',sans-serif;font-size:1rem;border-radius:4px;cursor:pointer;border:2px solid transparent;transition:all .3s;min-height:48px;justify-content:center}
+.btn-primary{background:var(--yellow);color:var(--charcoal);border-color:var(--yellow)}
+.btn-primary:hover{background:var(--white);border-color:var(--white);transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,.25)}
+.btn-outline{background:transparent;color:var(--white);border-color:var(--white)}
+.btn-outline:hover{background:var(--white);color:var(--charcoal);transform:translateY(-3px)}
+.hero-visual{position:relative;display:flex;justify-content:center;align-items:center;min-height:380px}
+.bolt-stack{position:relative;width:100%;max-width:380px;aspect-ratio:1;display:flex;justify-content:center;align-items:center}
+.bolt-bg{position:absolute;inset:0;background:linear-gradient(135deg,var(--yellow) 0%,var(--yellow-dark) 100%);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);box-shadow:0 25px 60px rgba(255,214,10,.3)}
+.bolt-icon{position:relative;color:var(--charcoal);font-size:9rem;z-index:2}
+.floating-card{position:absolute;background:var(--white);color:var(--charcoal);padding:14px 18px;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.2);display:flex;align-items:center;gap:10px;font-weight:600;font-size:.9rem}
+.floating-card i{color:var(--yellow);font-size:1.2rem}
+.fc-1{top:8%;left:-10%;animation:float 4s ease-in-out infinite}
+.fc-2{bottom:10%;right:-15%;animation:float 4s ease-in-out infinite 2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+/* SECTION BASE */
+section{padding:90px 0}
+.section-tag{display:inline-block;color:var(--yellow-dark);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.85rem;margin-bottom:14px}
+.section-title{font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:18px}
+.section-intro{color:var(--grey);font-size:1.05rem;max-width:680px;margin-bottom:50px}
+
+/* ABOUT */
+.about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.about-text p{margin-bottom:18px;color:#444}
+.signature{margin-top:24px;font-family:'Raleway',sans-serif;font-weight:700;color:var(--charcoal);border-left:4px solid var(--yellow);padding-left:14px}
+.signature small{display:block;color:var(--grey);font-weight:400;font-size:.85rem;margin-top:4px}
+.stats{display:flex;flex-direction:column;gap:18px}
+.stat{background:var(--yellow-soft);border-radius:14px;padding:30px;display:flex;align-items:center;gap:24px;border-left:6px solid var(--yellow);transition:transform .3s}
+.stat:hover{transform:translateX(6px)}
+.stat-num{font-family:'Raleway',sans-serif;font-weight:900;font-size:2.8rem;color:var(--charcoal);line-height:1}
+.stat-label{font-weight:600;color:var(--charcoal-soft)}
+
+/* SERVICES */
+.services{background:var(--light);position:relative}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.service-card{background:var(--white);padding:36px 30px;border-radius:12px;transition:all .35s;position:relative;overflow:hidden;border-bottom:3px solid transparent}
+.service-card::before{content:"";position:absolute;top:0;left:0;width:0;height:4px;background:var(--yellow);transition:width .4s}
+.service-card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(0,0,0,.08);border-bottom-color:var(--yellow)}
+.service-card:hover::before{width:100%}
+.service-icon{width:64px;height:64px;background:var(--yellow);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:var(--charcoal);margin-bottom:22px;transform:rotate(-5deg);transition:transform .3s}
+.service-card:hover .service-icon{transform:rotate(0)}
+.service-card h3{font-size:1.2rem;margin-bottom:12px}
+.service-card p{color:var(--grey);font-size:.95rem}
+
+/* WHY US */
+.why{background:var(--white)}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+.why-card{display:flex;gap:22px;padding:28px;border-radius:12px;background:var(--yellow-soft);transition:all .3s}
+.why-card:hover{background:var(--yellow-tint);transform:translateY(-4px)}
+.why-icon{flex-shrink:0;width:58px;height:58px;background:var(--charcoal);color:var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.why-card h3{font-size:1.15rem;margin-bottom:8px}
+.why-card p{color:#555;font-size:.95rem}
+
+/* PROCESS */
+.process{background:var(--charcoal);color:var(--white);position:relative;overflow:hidden}
+.process::before{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background-image:radial-gradient(circle at 20% 30%,rgba(255,214,10,.08) 0%,transparent 40%),radial-gradient(circle at 80% 70%,rgba(255,214,10,.06) 0%,transparent 40%)}
+.process .section-title{color:var(--white);position:relative}
+.process .section-intro{color:#B5B5B8;position:relative}
+.process-steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:40px}
+.process-steps::before{content:"";position:absolute;top:32px;left:8%;right:8%;height:2px;background:linear-gradient(90deg,transparent,var(--yellow),var(--yellow),transparent)}
+.step{text-align:center;position:relative;z-index:2}
+.step-num{width:64px;height:64px;background:var(--yellow);color:var(--charcoal);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Raleway',sans-serif;font-weight:900;font-size:1.6rem;margin:0 auto 20px;border:4px solid var(--charcoal);box-shadow:0 0 0 2px var(--yellow)}
+.step h3{color:var(--white);font-size:1.15rem;margin-bottom:10px}
+.step p{color:#B5B5B8;font-size:.92rem}
+
+/* TESTIMONIALS */
+.testimonials{background:var(--yellow-soft);position:relative}
+.testimonials::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--yellow) 1.2px,transparent 1.2px);background-size:24px 24px;opacity:.15}
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;position:relative}
+.test-card{background:var(--white);padding:32px 28px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.05);position:relative;transition:transform .3s}
+.test-card:hover{transform:translateY(-6px)}
+.test-card .quote-mark{position:absolute;top:18px;right:24px;font-size:3.5rem;color:var(--yellow);font-family:'Raleway',sans-serif;font-weight:900;line-height:1;opacity:.4}
+.stars{color:var(--yellow-dark);font-size:1.1rem;margin-bottom:14px;letter-spacing:2px}
+.test-card p{color:#444;font-style:italic;margin-bottom:18px;font-size:.95rem}
+.reviewer{font-weight:700;color:var(--charcoal);font-family:'Raleway',sans-serif;border-top:1px solid #eee;padding-top:14px}
+
+/* FAQ */
+.faq{background:var(--white)}
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{background:var(--light);border-radius:10px;margin-bottom:14px;overflow:hidden;border-left:4px solid var(--yellow)}
+.faq-q{width:100%;padding:22px 26px;background:none;border:none;display:flex;justify-content:space-between;align-items:center;cursor:pointer;text-align:left;font-family:'Raleway',sans-serif;font-weight:700;font-size:1.05rem;color:var(--charcoal);min-height:48px}
+.faq-q i{color:var(--yellow-dark);transition:transform .3s;font-size:1rem}
+.faq-item.active .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 26px}
+.faq-item.active .faq-a{max-height:300px;padding-bottom:22px}
+.faq-a p{color:#555}
+
+/* CONTACT/HOURS */
+.contact{background:var(--light)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:50px}
+.hours-card,.map-card{background:var(--white);border-radius:14px;padding:34px;box-shadow:0 4px 16px rgba(0,0,0,.04)}
+.hours-card h3,.map-card h3{font-size:1.4rem;margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.hours-card h3 i,.map-card h3 i{color:var(--yellow-dark)}
+.hour-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed #e5e5e5;font-size:.95rem}
+.hour-row:last-child{border-bottom:none}
+.hour-row .day{font-weight:600}
+.hour-row.closed .time{color:#c0392b;font-weight:600}
+.map-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.map-card h3{padding:26px 30px 0}
+.map-wrap{position:relative;width:100%;flex:1;min-height:340px;margin-top:18px}
+.map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.contact-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.action-card{background:var(--white);border-radius:14px;padding:30px;text-align:center;border:2px solid transparent;transition:all .3s}
+.action-card:hover{border-color:var(--yellow);transform:translateY(-4px)}
+.action-card i{font-size:2rem;color:var(--yellow-dark);margin-bottom:14px}
+.action-card h4{font-size:1.05rem;margin-bottom:8px}
+.action-card a{color:var(--charcoal);font-weight:600;word-break:break-word}
+.action-card a:hover{color:var(--yellow-dark)}
+.call-cta{display:block;text-align:center;background:var(--yellow);color:var(--charcoal);padding:24px;border-radius:14px;margin-top:30px;font-family:'Raleway',sans-serif;font-weight:800;font-size:1.4rem;transition:all .3s;border:3px solid var(--yellow)}
+.call-cta:hover{background:var(--charcoal);color:var(--yellow);border-color:var(--charcoal)}
+.call-cta i{margin-right:10px}
+
+/* FORM */
+.form-section{background:var(--white)}
+.contact-form{max-width:680px;margin:0 auto;background:var(--yellow-soft);padding:40px;border-radius:14px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-weight:600;margin-bottom:6px;font-size:.9rem}
+.form-group input,.form-group textarea{width:100%;padding:14px;border:2px solid #e8e3c4;border-radius:8px;font-family:inherit;font-size:1rem;background:var(--white);transition:border-color .25s}
+.form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--yellow-dark)}
+.form-group textarea{resize:vertical;min-height:130px}
+
+/* FOOTER */
+footer{background:var(--charcoal);color:#B5B5B8;padding:60px 0 24px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-col h4{color:var(--white);font-size:1.05rem;margin-bottom:18px;position:relative;padding-bottom:10px}
+.footer-col h4::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:3px;background:var(--yellow)}
+.footer-col p,.footer-col li{font-size:.92rem;margin-bottom:10px;line-height:1.7}
+.footer-col ul{list-style:none}
+.footer-col a:hover{color:var(--yellow)}
+.footer-col .logo{margin-bottom:16px}
+.footer-bottom{border-top:1px solid #333;padding-top:24px;text-align:center;font-size:.85rem}
+
+@media(max-width:900px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .services-grid,.test-grid,.process-steps{grid-template-columns:repeat(2,1fr)}
+  .process-steps::before{display:none}
+  .why-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:30px}
+  .contact-actions{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:var(--charcoal);flex-direction:column;gap:0;max-height:0;overflow:hidden;transition:max-height .35s;border-bottom:3px solid var(--yellow)}
+  .nav-links.open{max-height:420px}
+  .nav-links a{padding:16px 24px;width:100%;border-bottom:1px solid #2c2c30}
+  .nav-cta{margin:16px 24px;text-align:center}
+  .hamburger{display:block}
+  section{padding:60px 0}
+  .hero{padding:60px 0 70px}
+  .services-grid,.test-grid,.process-steps{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .floating-card{font-size:.8rem;padding:10px 14px}
+  .fc-1{left:0}.fc-2{right:0}
+}
+@media(max-width:480px){
+  .container{padding:0 18px}
+  .hero h1{font-size:1.9rem}
+  .hero p.sub{font-size:1rem}
+  .btn{width:100%;padding:14px 20px}
+  .hero-ctas{flex-direction:column}
+  .stat{padding:22px;gap:16px}
+  .stat-num{font-size:2.2rem}
+  .contact-form{padding:24px}
+  .call-cta{font-size:1.1rem;padding:18px}
+  .bolt-icon{font-size:6rem}
+  .bolt-stack{max-width:260px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#home" class="logo"><i class="fa-solid fa-bolt"></i>BLACK<span class="accent">WOLF</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:0490803138" class="nav-cta"><i class="fa-solid fa-phone"></i> 0490 803 138</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="hero-tag"><i class="fa-solid fa-location-dot"></i> Ballarat North · Servicing Melbourne</span>
+      <h1>Honest, Quality <span>Electrical Work</span> Across Ballarat and Melbourne</h1>
+      <p class="sub">Blackwolf Electrical is a locally run team based in Ballarat North, looking after homes and small businesses with friendly service, clear communication and fair pricing.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Your Job</a>
+        <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-file-lines"></i> Get a Free Quote</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="bolt-stack">
+        <div class="bolt-bg"></div>
+        <i class="fa-solid fa-bolt bolt-icon"></i>
+        <div class="floating-card fc-1"><i class="fa-solid fa-shield-halved"></i> Licensed & Insured</div>
+        <div class="floating-card fc-2"><i class="fa-solid fa-star"></i> 5-Star Reviews</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="section-tag">About the Business</span>
+        <h2 class="section-title">Meet Lochie and the Blackwolf Team</h2>
+        <p>Blackwolf Electrical was started with a simple idea: do good work, charge a fair price, and treat people the way you'd want a tradie to treat your own family.</p>
+        <p>Lochie runs the business out of Walker Street in Ballarat North and travels regularly down to Melbourne for clients who've heard about him through word of mouth. From installing ceiling fans to handling full domestic fit-outs, every job gets the same straightforward approach and clean finish.</p>
+        <p>Customers consistently mention the friendliness, the clear communication and the genuine care that goes into each visit.</p>
+        <div class="signature">— Lochie<small>Owner & Licensed Electrician</small></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="stat-num">100%</div><div class="stat-label">5-Star Reviews</div></div>
+        <div class="stat"><div class="stat-num">2</div><div class="stat-label">Regions Covered</div></div>
+        <div class="stat"><div class="stat-num">24/7</div><div class="stat-label">Emergency Support</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <span class="section-tag">What We Do</span>
+    <h2 class="section-title">Electrical Services Done Right</h2>
+    <p class="section-intro">From small domestic jobs to commercial fit-outs, we handle the full range of electrical work to Australian Standards.</p>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-bolt"></i></div><h3>Domestic Electrical</h3><p>From new power points and lighting upgrades to ceiling fans and switchboard work, we handle the everyday electrical jobs that keep your home running. All work is completed to Australian Standards with a tidy, no-mess finish.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-plug"></i></div><h3>Commercial Fit-Outs</h3><p>We work with small business operators across Ballarat and Melbourne on shop fit-outs, office wiring and lighting installs. Quotes are honest, timeframes are realistic, and we keep disruption to your trading hours to a minimum.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-lightbulb"></i></div><h3>Lighting Design & Installation</h3><p>LED downlights, feature lighting, outdoor sensors and energy-efficient upgrades that actually suit how you use the space. We'll talk through the options before drilling a single hole.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div><h3>Safety Switches & Inspections</h3><p>Older homes around Ballarat often hide dodgy wiring or missing safety switches that can put your family at risk. We'll inspect, test and update your setup so it meets current compliance and gives you peace of mind.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-bolt"></i></div><h3>Fault Finding & Repairs</h3><p>Tripping circuits, dead power points or flickering lights — we'll track down the cause rather than guess at it. Fast diagnosis, honest advice and a proper fix the first time.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>Maintenance & Upgrades</h3><p>Regular maintenance keeps your system safe and efficient. We can audit your current setup and prioritise upgrades to suit your home or business budget.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <span class="section-tag">Why Choose Blackwolf</span>
+    <h2 class="section-title">A Sparkie You Can Actually Trust</h2>
+    <p class="section-intro">Quality workmanship, clear pricing and genuine local service — that's the difference our clients keep coming back for.</p>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon"><i class="fa-solid fa-thumbs-up"></i></div><div><h3>Recommended by Locals</h3><p>Most of our work comes through word of mouth from happy Ballarat and Melbourne customers. That kind of trust isn't something we take lightly.</p></div></div>
+      <div class="why-card"><div class="why-icon"><i class="fa-solid fa-map-location-dot"></i></div><div><h3>Ballarat to Melbourne</h3><p>Based in Ballarat North but happy to travel down the Western Freeway for jobs across Melbourne. One trusted sparkie, two regions covered.</p></div></div>
+      <div class="why-card"><div class="why-icon"><i class="fa-solid fa-comments"></i></div><div><h3>Clear, Friendly Communication</h3><p>You'll know exactly what's happening, what it'll cost and when we'll be there. No tradie ghosting, no surprise invoices.</p></div></div>
+      <div class="why-card"><div class="why-icon"><i class="fa-solid fa-tag"></i></div><div><h3>Fair, Upfront Pricing</h3><p>Quality electrical work shouldn't cost the earth. We quote honestly and stick to it, so you can plan your budget without stress.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+    <span class="section-tag" style="color:var(--yellow)">How It Works</span>
+    <h2 class="section-title">Simple, Stress-Free Process</h2>
+    <p class="section-intro">Getting your electrical work sorted shouldn't be complicated. Here's our four-step approach.</p>
+    <div class="process-steps">
+      <div class="step"><div class="step-num">1</div><h3>Get in Touch</h3><p>Give Lochie a call or send through a quick message describing what you need sorted.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>On-Site Quote</h3><p>We'll come out, take a proper look and give you a clear, written quote with no hidden extras.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>Quality Workmanship</h3><p>Once you give the go-ahead, we book a time that suits and complete the job to Australian Standards.</p></div>
+      <div class="step"><div class="step-num">4</div><h3>Tidy Up & Walk Through</h3><p>We clean up, walk you through what's been done and make sure you're 100% happy before we leave.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <span class="section-tag">Reviews</span>
+    <h2 class="section-title">What Locals Are Saying</h2>
+    <p class="section-intro">Real feedback from real customers across Ballarat and Melbourne.</p>
+    <div class="test-grid">
+      <div class="test-card"><span class="quote-mark">"</span><div class="stars">★★★★★</div><p>Lochie came highly recommended by a friend for his quality and affordable electrical services. Although he's based in Ballarat, I was happy to find out he works across Melbourne. He installed two fans.</p><div class="reviewer">— Melinda Letts</div></div>
+      <div class="test-card"><span class="quote-mark">"</span><div class="stars">★★★★★</div><p>Thanks for your expertise with all our domestic electrical jobs. We especially appreciate your friendliness and clear communication. Highly recommend to others!</p><div class="reviewer">— Benjamin Cooke</div></div>
+      <div class="test-card"><span class="quote-mark">"</span><div class="stars">★★★★★</div><p>Highly recommend, friendly & efficient service at a great price!</p><div class="reviewer">— Felicity Martin</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="container">
+    <span class="section-tag">Got Questions?</span>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q">Do you service both Ballarat and Melbourne?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Yes — we're based in Ballarat North but regularly travel to Melbourne for jobs across the metro area. Give us a call with your suburb and we'll let you know what works.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Are you fully licensed and insured?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Absolutely. Blackwolf Electrical is a fully licensed Victorian electrical contractor with public liability insurance, and all work is completed to AS/NZS 3000 wiring standards.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you provide free quotes?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>For most domestic and small commercial jobs, yes. We'll come out, assess the work and provide an honest written quote so you know exactly where you stand before committing.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Can you handle emergency electrical issues?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Where possible, yes. If you've lost power, have a tripping safety switch or something feels unsafe, give us a ring and we'll do our best to get to you the same day.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <span class="section-tag">Get In Touch</span>
+    <h2 class="section-title">Hours & Location</h2>
+    <p class="section-intro">Drop by, give us a call, or send through a message — we'll get back to you quickly.</p>
+    <div class="contact-grid">
+      <div class="hours-card">
+        <h3><i class="fa-solid fa-clock"></i> Opening Hours</h3>
+        <div class="hour-row"><span class="day">Monday</span><span class="time">7:30 AM – 5:00 PM</span></div>
+        <div class="hour-row"><span class="day">Tuesday</span><span class="time">7:30 AM – 5:00 PM</span></div>
+        <div class="hour-row"><span class="day">Wednesday</span><span class="time">7:30 AM – 5:00 PM</span></div>
+        <div class="hour-row"><span class="day">Thursday</span><span class="time">7:30 AM – 5:00 PM</span></div>
+        <div class="hour-row"><span class="day">Friday</span><span class="time">7:30 AM – 5:00 PM</span></div>
+        <div class="hour-row"><span class="day">Saturday</span><span class="time">9:00 AM – 3:00 PM</span></div>
+        <div class="hour-row closed"><span class="day">Sunday</span><span class="time">Closed</span></div>
+        <a href="tel:0490803138" class="call-cta"><i class="fa-solid fa-phone-volume"></i>0490 803 138</a>
+      </div>
+      <div class="map-card">
+        <h3><i class="fa-solid fa-location-dot"></i> Find Us</h3>
+        <div class="map-wrap">
+          <iframe src="https://www.google.com/maps?q=401+Walker+St,+Ballarat+North+VIC+3350&output=embed" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-actions">
+      <div class="action-card"><i class="fa-solid fa-phone"></i><h4>Call Us</h4><a href="tel:0490803138">0490 803 138</a></div>
+      <div class="action-card"><i class="fa-solid fa-location-dot"></i><h4>Visit Us</h4><a href="https://maps.google.com/?q=401+Walker+St,+Ballarat+North+VIC+3350" target="_blank">401 Walker St, Ballarat North VIC 3350</a></div>
+      <div class="action-card"><i class="fa-solid fa-envelope"></i><h4>Email Us</h4><a href="mailto:info@blackwolfelectrical.com.au">info@blackwolfelectrical.com.au</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="form-section">
+  <div class="container">
+    <span class="section-tag" style="display:block;text-align:center">Send a Message</span>
+    <h2 class="section-title" style="text-align:center">Request a Free Quote</h2>
+    <form class="contact-form" action="mailto:info@blackwolfelectrical.com.au" method="post" enctype="text/plain">
+      <div class="form-row">
+        <div class="form-group"><label>Name</label><input type="text" name="name" required></div>
+        <div class="form-group"><label>Phone</label><input type="tel" name="phone" required></div>
+      </div>
+      <div class="form-group"><label>Email</label><input type="email" name="email" required></div>
+      <div class="form-group"><label>Suburb / Job Location</label><input type="text" name="location"></div>
+      <div class="form-group"><label>How can we help?</label><textarea name="message" placeholder="Briefly describe the electrical work you need..." required></textarea></div>
+      <button type="submit" class="btn btn-primary" style="width:100%"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="#home" class="logo"><i class="fa-solid fa-bolt"></i>BLACK<span class="accent">WOLF</span></a>
+        <p>Honest, quality electrical work across Ballarat and Melbourne. Locally run, fully licensed, and recommended by your neighbours.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-location-dot" style="color:var(--yellow);margin-right:8px"></i>401 Walker St, Ballarat North VIC 3350</p>
+        <p><i class="fa-solid fa-phone" style="color:var(--yellow);margin-right:8px"></i><a href="tel:0490803138">0490 803 138</a></p>
+        <p><i class="fa-solid fa-clock" style="color:var(--yellow);margin-right:8px"></i>Mon–Fri 7:30am–5pm · Sat 9am–3pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Blackwolf Electrical. All rights reserved. · Licensed Victorian Electrical Contractor</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Hamburger
+  const ham=document.getElementById('hamburger');
+  const navLinks=document.getElementById('navLinks');
+  ham.addEventListener('click',()=>{
+    navLinks.classList.toggle('open');
+    const icon=ham.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-xmark');
+  });
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    navLinks.classList.remove('open');
+    const icon=ham.querySelector('i');
+    icon.classList.add('fa-bars');
+    icon.classList.remove('fa-xmark');
+  }));
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const item=btn.parentElement;
+      const wasActive=item.classList.contains('active');
+      document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('active'));
+      if(!wasActive) item.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
